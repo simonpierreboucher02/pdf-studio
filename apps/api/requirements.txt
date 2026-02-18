@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pdfplumber
+pypdf
+pdf2docx
+Pillow
+python-dotenv
+anthropic
+aiofiles
